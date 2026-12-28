@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-11-24T03:26:16.457201629Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-28T05:08:05.610671747Z",
     "templateType": "trip_j",
     "propertyId": "679e6cad-c650-4383-a880-d194f2aa64dc",
     "homepageId": "01a2073e-b85b-7cd1-a460-ad799655ca0c"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 15,000원, 아동 1인 15,000원, 유아 무료 (1박기준/현장결제)\n- 유아(36개월 미만): 무료/인원 미포함\n※ 기준 인원 초과 시 추가 요금 발생",
-    "usageGuide": "[추가 요금]\n- 전객실\n- 요금: 성인 1인 15,000원, 아동 1인 15,000원, 유아 무료 (1박기준/현장결제)\n- 유아(36개월 미만): 무료/인원 미포함\n※ 기준 인원 초과 시 추가 요금 발생\n\n※ 객실 정리 후 퇴실점검을 받으셔야 합니다. 점검 후 객실 키를 반납해 주세요.\n※ 다른 이용 고객의 불편함이 없도록 무분별한 오락, 음주 및 고성방가를 자제하여 주시기 바랍니다.\n※ 문무대왕방 2층 침대 구비되어 객실사진과 실제가 상이한 점 양해 부탁드립니다.\n※ 별장룸의 화장실(2개) 중 하나는 보일러실 옆으로 위치하여 있어 욕실로의 사용은 불가합니다. 이점 유의하여 주시길 부탁드립니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 15,000원, 아동 1인 15,000원, 유아 무료 (1박기준/현장결제)\n- 유아(36개월 미만): 무료/인원 미포함\n※ 기준 인원 초과 시 추가 요금 발생\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 36개월 이상~8세 미만\n- 유아: 36개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 15,000원, 아동 1인 15,000원, 유아 무료\n(1박기준/현장결제)\n- 유아(36개월 미만): 무료/인원 미포함\n※ 기준 인원 초과 시 추가 요금 발생\n\n[개별바베큐]\n- 이용 객실: 전객실\n- 바베큐 형태: 숯불\n- 이용 요금: 2~3인 기준 20,000원/ 4~15인 기준 40,000원/ 그외 추가인원 펜션문의 (1박기준/현장결제)\n- 신청 시간: ~19:00\n- 이용 시간: ~22:00\n- 우천 시 이용 가능\n- 동계 시 이용 가능\n\n[애견동반]\n- 이용 객실: 전객실\n- 이용 요금: 1마리 10,000원(1박기준/현장결제)\n- 제한 무게: 5kg 미만\n- 제한 마릿수: 3마리\n- 제한 사항: 접종,교육이 된 애견만 가능합니다.\n- 애견 비품: 개인구비\n※ 애견식기/방석은 요청 시 제공 가능합니다.\n\n[부대시설]\n[노래방]\n- 가능객실: 문무대왕방, 별장룸\n- 이용 요금: 무료\n- 이용 시간: ~22:00\n※ 다른 고객님들의 편의를 위해 이용시간 이후에는 사용 불가합니다.\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 화재감지기 보유\n- OTT 이용 가능\n※ 개인계정사용\n\n[주차장]\n- 주차장 보유\n\n[교통편]\n[승용차 이용시]\n※ 지도에 아래 주소 중 하나를 검색해주세요.\n- 지번 주소 : 경북 경주시 감포읍 대본리 493-1\n- 도로명 주소 : 경북 경주시 감포읍 동해안로 1533-11\n\n[대중교통 이용시]\n- 경주역 1150버스 승차 대종교입구 하차 도보로 18분이동 도착",
+    "usageGuide": "[공지사항]\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 15,000원, 아동 1인 15,000원, 유아 무료 (1박기준/현장결제)\n- 유아(36개월 미만): 무료/인원 미포함\n※ 기준 인원 초과 시 추가 요금 발생\n\n※ 객실 정리 후 퇴실점검을 받으셔야 합니다. 점검 후 객실 키를 반납해 주세요.\n※ 다른 이용 고객의 불편함이 없도록 무분별한 오락, 음주 및 고성방가를 자제하여 주시기 바랍니다.\n※ 문무대왕방 2층 침대 구비되어 객실사진과 실제가 상이한 점 양해 부탁드립니다.\n※ 별장룸의 화장실(2개) 중 하나는 보일러실 옆으로 위치하여 있어 욕실로의 사용은 불가합니다. 이점 유의하여 주시길 부탁드립니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 15,000원, 아동 1인 15,000원, 유아 무료 (1박기준/현장결제)\n- 유아(36개월 미만): 무료/인원 미포함\n※ 기준 인원 초과 시 추가 요금 발생\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 36개월 이상~8세 미만\n- 유아: 36개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n- 유아(36개월 미만): 무료/인원 미포함\n※ 기준 인원 초과 시 추가 요금 발생\n\n[개별바베큐]\n- 이용 객실: 전객실\n- 바베큐 형태: 숯불\n- 이용 요금: 2~3인 기준 20,000원/ 4~15인 기준 40,000원/ 그외 추가인원 펜션문의 (1박기준/현장결제)\n- 신청 시간: ~19:00\n- 이용 시간: ~22:00\n- 우천 시 이용 가능\n- 동계 시 이용 가능\n\n[애견동반]\n- 이용 객실: 전객실\n- 이용 요금: 1마리 10,000원(1박기준/현장결제)\n- 제한 무게: 5kg 미만\n- 제한 마릿수: 3마리\n- 제한 사항: 접종,교육이 된 애견만 가능합니다.\n- 애견 비품: 개인구비\n※ 애견식기/방석은 요청 시 제공 가능합니다.\n\n[부대시설]\n[노래방]\n- 가능객실: 문무대왕방, 별장룸\n- 이용 요금: 무료\n- 이용 시간: ~22:00\n※ 다른 고객님들의 편의를 위해 이용시간 이후에는 사용 불가합니다.\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 화재감지기 보유\n- OTT 이용 가능\n※ 개인계정사용\n\n[주차장]\n- 주차장 보유\n\n[교통편]\n[승용차 이용시]\n※ 지도에 아래 주소 중 하나를 검색해주세요.\n- 지번 주소 : 경북 경주시 감포읍 대본리 493-1\n- 도로명 주소 : 경북 경주시 감포읍 동해안로 1533-11\n\n[대중교통 이용시]\n- 경주역 1150버스 승차 대종교입구 하차 도보로 18분이동 도착",
     "reservationGuide": "[추가 요금]\n- 전객실\n- 요금: 성인 1인 15,000원, 아동 1인 15,000원, 유아 무료 (1박기준/현장결제)\n- 유아(36개월 미만): 무료/인원 미포함\n※ 기준 인원 초과 시 추가 요금 발생\n\n※ 객실 정리 후 퇴실점검을 받으셔야 합니다. 점검 후 객실 키를 반납해 주세요.\n※ 다른 이용 고객의 불편함이 없도록 무분별한 오락, 음주 및 고성방가를 자제하여 주시기 바랍니다.\n※ 문무대왕방 2층 침대 구비되어 객실사진과 실제가 상이한 점 양해 부탁드립니다.\n※ 별장룸의 화장실(2개) 중 하나는 보일러실 옆으로 위치하여 있어 욕실로의 사용은 불가합니다. 이점 유의하여 주시길 부탁드립니다.",
     "province": "도/시",
     "city": "시/군/구",
@@ -409,7 +409,7 @@
           {
             "id": "46d3da3e-c5d7-4e10-b868-c2116dc9bbcb",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/21/Hqe6JsPmFDSV.jpg",
-            "sortOrder": 0,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -419,7 +419,7 @@
           {
             "id": "78e4bacd-e649-4bb4-b3cc-07f5f1cbca4e",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/21/BmJ4tvf8gHxe.jpg",
-            "sortOrder": 0,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -427,7 +427,7 @@
           {
             "id": "bbed21c0-5121-42f5-b0b6-6f12d140dfe5",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/21/IH94z3cTgbrW.jpg",
-            "sortOrder": 1,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -435,7 +435,7 @@
           {
             "id": "fd0d2c6a-459e-4a78-95dd-abc908cffbfc",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/21/pY9w8zGSmKkM.jpg",
-            "sortOrder": 2,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -443,7 +443,7 @@
           {
             "id": "31f9f06a-e0bf-44b1-9659-5096267e7613",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/21/bS2690oZJav3.jpg",
-            "sortOrder": 3,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -451,7 +451,7 @@
           {
             "id": "f99e14c2-55c7-4118-922a-24c050dfa3ba",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/21/rynjsMtJhKQP.jpg",
-            "sortOrder": 4,
+            "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -459,7 +459,7 @@
           {
             "id": "3d73ec5c-c22e-4521-8543-8995179190b3",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/21/dUvTZC7FIKn8.jpg",
-            "sortOrder": 5,
+            "sortOrder": 11,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -467,7 +467,7 @@
           {
             "id": "9d16faa9-d1b2-4c2d-86cc-7586ff796ce9",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/21/wCyLmUArgVtb.jpg",
-            "sortOrder": 6,
+            "sortOrder": 12,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -475,7 +475,7 @@
           {
             "id": "0cd99978-1aec-4890-b2d2-e8f1b7283c07",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/07/21/YSumaFyALV90.jpg",
-            "sortOrder": 7,
+            "sortOrder": 13,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -496,7 +496,7 @@
       "group": null,
       "size": 59.5,
       "baseOccupancy": 2,
-      "maxOccupancy": 6,
+      "maxOccupancy": 5,
       "totalRoomCount": {
         "bedroom": 1,
         "bathroom": 1,
@@ -569,7 +569,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a18b55-7998-7c82-9724-42e9ab8be54d",
+              "id": "01a27c96-46ce-7b87-8329-e285de40d594",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/viAo1hSpHXCz.jpg",
               "sortOrder": 3,
               "description": "",
@@ -579,7 +579,7 @@
           ],
           "interior": [
             {
-              "id": "01a18b55-7998-7cac-a5fa-f4dfd7c657ff",
+              "id": "01a27c96-46cf-7529-a62e-efaeba68449d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/wpxPLifKlg02.jpg",
               "sortOrder": 4,
               "description": "",
@@ -587,7 +587,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7998-7d04-9c4a-ac79ca3b77ec",
+              "id": "01a27c96-46cf-7bb3-b6ca-6e3ccb5301ac",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/FQTtoP3Jkgqi.jpg",
               "sortOrder": 5,
               "description": "",
@@ -595,7 +595,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7998-7d27-89d2-e2923fa86acc",
+              "id": "01a27c96-46d0-7117-bdbd-dc769a311b89",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/OY3iFmgcDdt5.jpg",
               "sortOrder": 6,
               "description": "",
@@ -603,7 +603,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7998-7d4a-bf71-5a5649b81cf2",
+              "id": "01a27c96-46d0-7740-9cb2-be1e27fb7684",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/gIrQBaOs60Fb.jpg",
               "sortOrder": 7,
               "description": "",
@@ -611,7 +611,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7998-7d61-abca-a0df9bd2f5fd",
+              "id": "01a27c96-46d0-79c1-9479-bc3df3e08620",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/wMYpeWAIKHPd.jpg",
               "sortOrder": 8,
               "description": "",
@@ -619,7 +619,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7998-7d72-8200-c1c79534fd39",
+              "id": "01a27c96-46d0-7cf9-90c6-975bf436a870",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/R58ar2dskXWP.jpg",
               "sortOrder": 9,
               "description": "",
@@ -641,7 +641,7 @@
       "group": null,
       "size": 69.42,
       "baseOccupancy": 2,
-      "maxOccupancy": 6,
+      "maxOccupancy": 7,
       "totalRoomCount": {
         "bedroom": 1,
         "bathroom": 1,
@@ -714,7 +714,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a18b55-7a6a-7b6d-be42-c548a3a3321e",
+              "id": "01a27c96-4887-7f1a-88d2-1d8271c79142",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/sR79oTBzPxKd.jpg",
               "sortOrder": 3,
               "description": "",
@@ -724,7 +724,7 @@
           ],
           "interior": [
             {
-              "id": "01a18b55-7a6a-7b94-854a-687a787c7ec5",
+              "id": "01a27c96-4888-77d0-9de1-af3ededcd486",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/QDiSudIJtvh8.jpg",
               "sortOrder": 4,
               "description": "",
@@ -732,7 +732,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7a6a-7ba7-bb26-b915615f1108",
+              "id": "01a27c96-4888-7a55-802c-d7fa6140c9b6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/FsJgQAZMaG3X.jpg",
               "sortOrder": 5,
               "description": "",
@@ -740,7 +740,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7a6a-7bde-9c16-bab93045611f",
+              "id": "01a27c96-4889-73bd-a59d-53f9b8631f11",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/IFGBgtiMuq4b.jpg",
               "sortOrder": 6,
               "description": "",
@@ -748,7 +748,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7a6a-7bef-8c07-dca1ce97b044",
+              "id": "01a27c96-4889-75f2-9a07-2ba2f8773646",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/obmfjz9v24cT.jpg",
               "sortOrder": 7,
               "description": "",
@@ -756,7 +756,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7a6a-7c2a-ba44-afd741ed73a6",
+              "id": "01a27c96-4889-7cdd-b22a-ff36f8a16275",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/Pd1QT59wxJkr.jpg",
               "sortOrder": 8,
               "description": "",
@@ -764,7 +764,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7a6a-7c3b-a024-86bc9f2333f0",
+              "id": "01a27c96-4889-7ef2-bad9-08c939931d7e",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/F87JnwIsZSmT.jpg",
               "sortOrder": 9,
               "description": "",
@@ -772,7 +772,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7a6a-7c4e-93df-456167f302c7",
+              "id": "01a27c96-488a-7114-94a8-a737cef90639",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/jGyqe8c0xiRA.jpg",
               "sortOrder": 10,
               "description": "",
@@ -881,7 +881,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a18b55-7b44-7b3e-a93e-24729210049c",
+              "id": "01a27c96-49f0-7ca7-b4ea-2a1f488fb240",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/U1YnqKtwdrT8.jpg",
               "sortOrder": 1,
               "description": "",
@@ -891,7 +891,7 @@
           ],
           "interior": [
             {
-              "id": "01a18b55-7b44-7b68-b9f5-21f02d29841b",
+              "id": "01a27c96-49f1-7595-947a-5cd0e7ededcf",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/nhWxovHUsNt3.jpg",
               "sortOrder": 2,
               "description": "",
@@ -899,7 +899,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7b84-884d-f6155085441b",
+              "id": "01a27c96-49f1-7a90-8e7f-444f033aee1a",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/rSi18hH3AdIK.jpg",
               "sortOrder": 3,
               "description": "",
@@ -907,7 +907,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7b9d-a19b-4f4de8a83eb0",
+              "id": "01a27c96-49f1-7eb9-ad0d-498c434c65db",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/SNZDxgYzIQhe.jpg",
               "sortOrder": 4,
               "description": "",
@@ -915,7 +915,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7ba9-8587-89010da10e00",
+              "id": "01a27c96-49f2-70af-8b3b-a23a54c02562",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/lcmk7nTrgj3J.jpg",
               "sortOrder": 5,
               "description": "",
@@ -923,7 +923,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7bc0-a9ec-189aeaefc0b3",
+              "id": "01a27c96-49f2-7739-9313-c9ac1ef97343",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/jcUxVLtKY5o9.jpg",
               "sortOrder": 6,
               "description": "",
@@ -931,7 +931,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7bde-bbfb-7c900d157750",
+              "id": "01a27c96-49f2-7b97-8d56-09bb8bdae0a5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/xckfoiheVdQ5.jpg",
               "sortOrder": 7,
               "description": "",
@@ -939,7 +939,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7c01-8909-ffa663ab2f19",
+              "id": "01a27c96-49f3-71f1-8a89-d807cc0b6403",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/M59V4wEegGlS.jpg",
               "sortOrder": 8,
               "description": "",
@@ -947,7 +947,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7c0d-a5c0-9bd84f8cfc72",
+              "id": "01a27c96-49f3-744d-8bb0-39cbe96ebcf0",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/wreFI4aBcbhx.jpg",
               "sortOrder": 9,
               "description": "",
@@ -955,7 +955,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7c32-be49-ebafa71ab7ab",
+              "id": "01a27c96-49f3-7ad2-82b4-d6e61f170ae8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/USsDkBFEix09.jpg",
               "sortOrder": 10,
               "description": "",
@@ -963,7 +963,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7c3d-9aa2-1edbc0bbc306",
+              "id": "01a27c96-49f3-7d7c-9670-0fa2cfade419",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/w2dM0ErCJIhZ.jpg",
               "sortOrder": 11,
               "description": "",
@@ -971,7 +971,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7c5f-a535-3ffce7204c22",
+              "id": "01a27c96-49f4-744a-a279-7b4e73f1c473",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/Oa8SEAzFqbBJ.jpg",
               "sortOrder": 12,
               "description": "",
@@ -979,7 +979,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7c75-ac3a-bb0cc5e095a3",
+              "id": "01a27c96-49f4-7a6b-8f33-c2c0d1a1372d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/lVgDihseRvQS.jpg",
               "sortOrder": 13,
               "description": "",
@@ -987,7 +987,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7c8a-98eb-9b546be87a8e",
+              "id": "01a27c96-49f4-7eb7-bd3e-f439ccaa46ea",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/phaSBuC6Iqv7.jpg",
               "sortOrder": 14,
               "description": "",
@@ -995,7 +995,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7c98-8ec5-1926849a957e",
+              "id": "01a27c96-49f5-70a8-b8a0-81905b642db5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/ftTKJ3nRVyA6.jpg",
               "sortOrder": 15,
               "description": "",
@@ -1003,7 +1003,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7b44-7cb9-b644-e0b45c43a5ae",
+              "id": "01a27c96-49f5-7723-a411-54e69988e2ee",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/ljPurO9tpAUd.jpg",
               "sortOrder": 16,
               "description": "",
@@ -1113,7 +1113,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a18b55-7c1b-7c4b-ac35-227d5d1f718a",
+              "id": "01a27c96-44e2-7ffb-b089-f0193b8dd531",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/3oqKGiUDkW4f.jpg",
               "sortOrder": 3,
               "description": "",
@@ -1123,7 +1123,7 @@
           ],
           "interior": [
             {
-              "id": "01a18b55-7c1b-7c75-8836-58b9e60e6912",
+              "id": "01a27c96-44e3-78a1-98b4-966578bdcda6",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/O1D0nVgLMZ2v.jpg",
               "sortOrder": 4,
               "description": "",
@@ -1131,7 +1131,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c1b-7c94-bff5-ae0541647bb8",
+              "id": "01a27c96-44e3-7e15-be69-1c9a1dbbef29",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/fl5NsuE3WXz8.jpg",
               "sortOrder": 5,
               "description": "",
@@ -1139,7 +1139,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c1b-7cab-9730-83f4e1b84bbb",
+              "id": "01a27c96-44e4-73e2-86ee-e0b31df19341",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/PeMY6ZKIr8tq.jpg",
               "sortOrder": 6,
               "description": "",
@@ -1147,7 +1147,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c1b-7cc1-ad9f-e9c3fdda556c",
+              "id": "01a27c96-44e4-79a1-abac-7db8130e7e0d",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/pbcf6ewVhjUW.jpg",
               "sortOrder": 7,
               "description": "",
@@ -1155,7 +1155,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c1b-7cd7-ba7c-3d32b9d067f1",
+              "id": "01a27c96-44e4-7ef7-bdae-aa42f643c9e5",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/1x3JUTG4vkEb.jpg",
               "sortOrder": 8,
               "description": "",
@@ -1163,7 +1163,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c1b-7ceb-94e8-192d7cff0932",
+              "id": "01a27c96-44e5-7446-b8ac-88706307007c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/KHmqFPh1aBlX.jpg",
               "sortOrder": 9,
               "description": "",
@@ -1171,7 +1171,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c1b-7d1d-9cdc-c0c2b0a2ab63",
+              "id": "01a27c96-44e5-7988-aeed-119552cbffff",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/L5ouJYjKD826.jpg",
               "sortOrder": 10,
               "description": "",
@@ -1179,7 +1179,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c1b-7d35-811b-9e1ae8e0de65",
+              "id": "01a27c96-44e5-7c41-8a0d-be33ec97145b",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/SuCsDjTJb1M5.jpg",
               "sortOrder": 11,
               "description": "",
@@ -1187,7 +1187,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c1b-7d76-8b91-2c3cadf5cea7",
+              "id": "01a27c96-44e6-75df-a9e5-35bc8f196a84",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/E9nTuOd2i0o7.jpg",
               "sortOrder": 12,
               "description": "",
@@ -1195,7 +1195,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c1b-7d8d-91cd-c8e73221a5e3",
+              "id": "01a27c96-44e6-78a4-940a-551a5d573214",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/N2M4koFd1Een.jpg",
               "sortOrder": 13,
               "description": "",
@@ -1203,7 +1203,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c1b-7db9-a598-d46c89803b3f",
+              "id": "01a27c96-44e6-7eef-ac9f-9934043eea33",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/UQoruhEwybSj.jpg",
               "sortOrder": 14,
               "description": "",
@@ -1211,7 +1211,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c3b-7d68-95fd-08ddd94aafc4",
+              "id": "01a27c96-44e7-76fd-b9b2-5cfd45babcd4",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/rSWoMa7Uh58Z.jpg",
               "sortOrder": 15,
               "description": "",
@@ -1219,7 +1219,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c3b-7fd2-880c-981563a4ec39",
+              "id": "01a27c96-44e7-7d2c-b546-e89125ea8ecd",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/gQ1CsBzju2hv.jpg",
               "sortOrder": 16,
               "description": "",
@@ -1227,7 +1227,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c3b-7fe7-9661-6298bd8df9e9",
+              "id": "01a27c96-44e8-7108-9c0b-779a266a0656",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/ADriLYZ4JhE5.jpg",
               "sortOrder": 17,
               "description": "",
@@ -1235,7 +1235,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b55-7c3c-7002-be61-0c0a521c420f",
+              "id": "01a27c96-44e8-7414-9403-e6c50b627883",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/07/21/zx3Va7MYKREp.jpg",
               "sortOrder": 18,
               "description": "",
