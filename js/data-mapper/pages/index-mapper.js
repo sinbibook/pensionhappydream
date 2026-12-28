@@ -21,7 +21,7 @@
     var section = landingPage && landingPage.sections && landingPage.sections[0];
     if (!section || section.enabled !== true) return false;
 
-    return !isFromSameSite() && !isFromLinkedProperty(section);
+    return !isFromSameSite() && !isFromAdminPreview() && !isFromLinkedProperty(section);
   }
 
   function getReferrerUrl() {
@@ -35,6 +35,13 @@
   function isFromSameSite() {
     var ref = getReferrerUrl();
     return !!ref && ref.origin === window.location.origin;
+  }
+
+  // 어드민 미리보기 사이트(템플릿 미리보기)의 랜딩 카드를 눌러 온 경우.
+  // 미리보기에서도 카드는 실제 사이트 랜딩처럼 그 숙소 홈으로 가야 하므로 랜딩을 건너뛴다.
+  function isFromAdminPreview() {
+    var ref = getReferrerUrl();
+    return !!ref && normalizeHost(ref.host) === 'sinbibook.github.io';
   }
 
   // 크로스 도메인 referrer 는 브라우저 기본 정책상 origin 만 오므로 호스트로만 비교한다 (www. 유무는 무시).
@@ -78,6 +85,7 @@
     if (this.maybeRedirectToLanding()) return;
 
     this.mapPropertyNames();
+    this.mapIntroVideo();
     this.mapHero();
     this.mapRooms();
     this.mapSpecial();
@@ -106,6 +114,29 @@
   // .main_room / .main_special 의 본체는 customFields.roomtypes[] 와
   // property.facilities[] 가 채운다. essence / signature 는 그 위의
   // 리드 한 줄만 담당한다.
+  // MAPPER: signature.videos[0] → .vimeoWrap 인트로 영상 밴드 (히어로 위)
+  // signature 는 리드 한 줄만 쓰고 사진·영상 칸이 비어 있어 영상 칸으로 쓴다
+  // (크롤러가 원본 .vimeoWrap video 를 여기 담는다 — template-A 와 같은 자리).
+  // mediaType 이 'video' 일 때만 연다. 영상이 없으면 .vimeoWrap 째 숨긴다 —
+  // <video> 만 비우면 브라우저가 빈 플레이어(컨트롤 바)를 그려 히어로 위에 검은 띠가 남는다.
+  IndexMapper.prototype.mapIntroVideo = function () {
+    var signature = this.getSection().signature || {};
+    var url =
+      signature.mediaType === 'video' ? this.getFirstSelectedImage(signature.videos || []) : '';
+
+    document.querySelectorAll('[data-index-hero-video-wrap]').forEach(function (wrap) {
+      wrap.style.display = url ? '' : 'none';
+    });
+    document.querySelectorAll('[data-index-hero-video]').forEach(function (video) {
+      if (!url) {
+        video.removeAttribute('src');
+        return;
+      }
+      // 같은 URL 을 다시 넣으면 재생이 처음으로 돌아간다 (미리보기 재매핑 시)
+      if (video.getAttribute('src') !== url) video.src = url;
+    });
+  };
+
   IndexMapper.prototype.getSection = function () {
     var page = this.getPages().index;
     return (page && page.sections && page.sections[0]) || {};
@@ -380,7 +411,7 @@
   //   iframe(어드민 프리뷰)·내부 이동은 JSON 을 읽기 전에 바로 건너뛴다 (어차피 랜딩으로 안 보낸다).
   (function earlyLandingGate() {
     if (window.top !== window.self) return;
-    if (isFromSameSite()) return;
+    if (isFromSameSite() || isFromAdminPreview()) return;
 
     var reveal = window.__tplReveal;
     var decided = false;
